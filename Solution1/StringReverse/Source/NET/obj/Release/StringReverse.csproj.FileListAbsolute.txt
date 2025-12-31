@@ -1,0 +1,2 @@
+E:\C#\Solution1\StringReverse\Source\NET\obj\Release\StringReverse.csproj.AssemblyReference.cache
+E:\C#\Solution1\StringReverse\Source\NET\obj\Release\StringReverse.csproj.CoreCompileInputs.cache

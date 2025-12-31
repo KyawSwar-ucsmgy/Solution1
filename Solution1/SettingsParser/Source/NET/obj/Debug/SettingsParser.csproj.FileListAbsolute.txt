@@ -1,0 +1,7 @@
+E:\C#\Solution1\SettingsParser\Source\NET\bin\OutSystems.NssSettingsParser.dll
+E:\C#\Solution1\SettingsParser\Source\NET\bin\OutSystems.NssSettingsParser.pdb
+E:\C#\Solution1\SettingsParser\Source\NET\bin\OutSystems.NssSettingsParser.xml
+E:\C#\Solution1\SettingsParser\Source\NET\obj\Debug\SettingsParser.csproj.AssemblyReference.cache
+E:\C#\Solution1\SettingsParser\Source\NET\obj\Debug\SettingsParser.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\SettingsParser\Source\NET\obj\Debug\OutSystems.NssSettingsParser.dll
+E:\C#\Solution1\SettingsParser\Source\NET\obj\Debug\OutSystems.NssSettingsParser.pdb

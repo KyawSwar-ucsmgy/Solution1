@@ -1,0 +1,7 @@
+E:\C#\Solution1\StringReverse\Source\NET\bin\OutSystems.NssStringReverse.dll
+E:\C#\Solution1\StringReverse\Source\NET\bin\OutSystems.NssStringReverse.pdb
+E:\C#\Solution1\StringReverse\Source\NET\bin\OutSystems.NssStringReverse.xml
+E:\C#\Solution1\StringReverse\Source\NET\obj\Debug\StringReverse.csproj.AssemblyReference.cache
+E:\C#\Solution1\StringReverse\Source\NET\obj\Debug\StringReverse.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\StringReverse\Source\NET\obj\Debug\OutSystems.NssStringReverse.dll
+E:\C#\Solution1\StringReverse\Source\NET\obj\Debug\OutSystems.NssStringReverse.pdb

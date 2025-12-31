@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssRock_Paper_Scissors</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssRock_Paper_Scissors.CssRock_Paper_Scissors.MssPlayRSP(System.String,System.String@,System.String@)">
+            <summary>
+            
+            </summary>
+            <param name="ssUserChoice_"></param>
+            <param name="ssComputerChoice_"></param>
+            <param name="ssResult_"></param>
+        </member>
+        <member name="M:OutSystems.NssRock_Paper_Scissors.IssRock_Paper_Scissors.MssPlayRSP(System.String,System.String@,System.String@)">
+            <summary>
+            
+            </summary>
+            <param name="ssUserChoice_"></param>
+            <param name="ssComputerChoice_"></param>
+            <param name="ssResult_"></param>
+        </member>
+    </members>
+</doc>

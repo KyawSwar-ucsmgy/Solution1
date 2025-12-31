@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssMarkdownToHTML</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssMarkdownToHTML.CssMarkdownToHTML.MssMarkdown_ConvertToHTML(System.String,System.String@)">
+            <summary>
+            This action is created for to convert the markdown text to HTML format
+            </summary>
+            <param name="ssMarkdown"></param>
+            <param name="ssHTML"></param>
+        </member>
+        <member name="M:OutSystems.NssMarkdownToHTML.IssMarkdownToHTML.MssMarkdown_ConvertToHTML(System.String,System.String@)">
+            <summary>
+            This action is created for to convert the markdown text to HTML format
+            </summary>
+            <param name="ssMarkdown"></param>
+            <param name="ssHTML"></param>
+        </member>
+    </members>
+</doc>

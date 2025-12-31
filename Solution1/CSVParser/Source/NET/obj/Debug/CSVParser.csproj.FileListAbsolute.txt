@@ -1,0 +1,7 @@
+E:\C#\Solution1\CSVParser\Source\NET\bin\OutSystems.NssCSVParser.dll
+E:\C#\Solution1\CSVParser\Source\NET\bin\OutSystems.NssCSVParser.pdb
+E:\C#\Solution1\CSVParser\Source\NET\bin\OutSystems.NssCSVParser.xml
+E:\C#\Solution1\CSVParser\Source\NET\obj\Debug\CSVParser.csproj.AssemblyReference.cache
+E:\C#\Solution1\CSVParser\Source\NET\obj\Debug\CSVParser.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\CSVParser\Source\NET\obj\Debug\OutSystems.NssCSVParser.dll
+E:\C#\Solution1\CSVParser\Source\NET\obj\Debug\OutSystems.NssCSVParser.pdb

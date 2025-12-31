@@ -1,0 +1,7 @@
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\bin\OutSystems.NssImportExtension2.dll
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\bin\OutSystems.NssImportExtension2.pdb
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\bin\OutSystems.NssImportExtension2.xml
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\obj\Debug\ImportExtension2.csproj.AssemblyReference.cache
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\obj\Debug\ImportExtension2.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\obj\Debug\OutSystems.NssImportExtension2.dll
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\obj\Debug\OutSystems.NssImportExtension2.pdb

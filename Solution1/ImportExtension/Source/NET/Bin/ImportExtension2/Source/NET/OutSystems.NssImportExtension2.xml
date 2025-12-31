@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssImportExtension2</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssImportExtension2.CssImportExtension2.MssCssImportExtension2Add(System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            Import Details:
+            
+             - Action CssImportExtension2Add:
+                    Target: Method Add(int, int): int
+                    Declaring Type: OutSystems.NssImportExtension2.CssImportExtension2
+                    Parameters:
+                        x(Integer &lt;- int)
+                        y(Integer &lt;- int)
+                        Return_Int32(Integer &lt;- int): Parameter added to hold the method return
+            </summary>
+            <param name="ssx"></param>
+            <param name="ssy"></param>
+            <param name="ssReturn_Int32"></param>
+        </member>
+        <member name="M:OutSystems.NssImportExtension2.IssImportExtension2.MssCssImportExtension2Add(System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            Import Details:
+            
+             - Action CssImportExtension2Add:
+                    Target: Method Add(int, int): int
+                    Declaring Type: OutSystems.NssImportExtension2.CssImportExtension2
+                    Parameters:
+                        x(Integer &lt;- int)
+                        y(Integer &lt;- int)
+                        Return_Int32(Integer &lt;- int): Parameter added to hold the method return
+            </summary>
+            <param name="ssx"></param>
+            <param name="ssy"></param>
+            <param name="ssReturn_Int32"></param>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,5 @@
+E:\C#\Solution1\Extension\Source\NET\bin\OutSystems.NssExtensionone.dll
+E:\C#\Solution1\Extension\Source\NET\bin\OutSystems.NssExtensionone.xml
+E:\C#\Solution1\Extension\Source\NET\obj\Release\Extensionone.csproj.AssemblyReference.cache
+E:\C#\Solution1\Extension\Source\NET\obj\Release\Extensionone.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\Extension\Source\NET\obj\Release\OutSystems.NssExtensionone.dll

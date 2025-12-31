@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssExtension</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssExtension.CssExtension.MssReverseString(System.String,System.String@)">
+            <summary>
+            
+            </summary>
+            <param name="ssinputString"></param>
+            <param name="ssreverseString"></param>
+        </member>
+        <member name="M:OutSystems.NssExtension.IssExtension.MssReverseString(System.String,System.String@)">
+            <summary>
+            
+            </summary>
+            <param name="ssinputString"></param>
+            <param name="ssreverseString"></param>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssRandomNumberGuess</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssRandomNumberGuess.CssRandomNumberGuess.MssGenerateTargetNumber(System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            
+            </summary>
+            <param name="ssMin"></param>
+            <param name="ssMax"></param>
+            <param name="ssRandomNumber"></param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.CssRandomNumberGuess.MssCheckGuess(System.Int32,System.Int32,OutSystems.NssRandomNumberGuess.RCGuessResultRecord@)">
+            <summary>
+            
+            </summary>
+            <param name="ssTargetNumber"></param>
+            <param name="ssUserGuess"></param>
+            <param name="ssResult"></param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.IssRandomNumberGuess.MssCheckGuess(System.Int32,System.Int32,OutSystems.NssRandomNumberGuess.RCGuessResultRecord@)">
+            <summary>
+            
+            </summary>
+            <param name="ssTargetNumber"></param>
+            <param name="ssUserGuess"></param>
+            <param name="ssResult"></param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.IssRandomNumberGuess.MssGenerateTargetNumber(System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            
+            </summary>
+            <param name="ssMin"></param>
+            <param name="ssMax"></param>
+            <param name="ssRandomNumber"></param>
+        </member>
+        <member name="T:OutSystems.NssRandomNumberGuess.STGuessResultStructure">
+            <summary>
+            Structure <code>STGuessResultStructure</code> that represents the Service Studio structure
+             <code>GuessResult</code> <p> Description: </p>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.STGuessResultStructure.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.STGuessResultStructure.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.STGuessResultStructure.ReadIM(OutSystems.NssRandomNumberGuess.STGuessResultStructure)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssRandomNumberGuess.RCGuessResultRecord">
+            <summary>
+            Structure <code>RCGuessResultRecord</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RCGuessResultRecord.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RCGuessResultRecord.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RCGuessResultRecord.ReadIM(OutSystems.NssRandomNumberGuess.RCGuessResultRecord)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssRandomNumberGuess.RLGuessResultRecordList">
+            <summary>
+            RecordList type <code>RLGuessResultRecordList</code> that represents a record list of
+             <code>GuessResult</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RLGuessResultRecordList.#ctor">
+            <summary>
+            Default Constructor
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RLGuessResultRecordList.#ctor(System.Data.IDbTransaction)">
+            <summary>
+            Constructor with transaction parameter
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RLGuessResultRecordList.#ctor(System.Data.IDbTransaction,OutSystems.HubEdition.RuntimePlatform.Db.OSList{OutSystems.NssRandomNumberGuess.RCGuessResultRecord}.ReadDBMethodDelegate)">
+            <summary>
+            Constructor with transaction parameter and alternate read method
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+            <param name="alternateReadDBMethod"> Alternate Read Method</param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RLGuessResultRecordList.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Constructor declaration for serialization
+            </summary>
+            <param name="info"> SerializationInfo</param>
+            <param name="context"> StreamingContext</param>
+        </member>
+        <member name="M:OutSystems.NssRandomNumberGuess.RLGuessResultRecordList.NewList">
+            <summary>
+            Create as new list
+            </summary>
+            <returns>The new record list</returns>
+        </member>
+    </members>
+</doc>

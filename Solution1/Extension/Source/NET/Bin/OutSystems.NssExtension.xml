@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssExtension</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssExtension.CssExtension.MssAddition(System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            
+            </summary>
+            <param name="ssParameter1"></param>
+            <param name="ssParameter2"></param>
+            <param name="ssParameter3"></param>
+        </member>
+        <member name="M:OutSystems.NssExtension.IssExtension.MssAddition(System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            
+            </summary>
+            <param name="ssParameter1"></param>
+            <param name="ssParameter2"></param>
+            <param name="ssParameter3"></param>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,110 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssMath_Parser</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssMath_Parser.CssMath_Parser.MssExpression_Calculate(System.String,OutSystems.NssMath_Parser.RLArgumentRecordList,System.Decimal@)">
+            <summary>
+            
+            </summary>
+            <param name="ssExpression"></param>
+            <param name="ssArguments"></param>
+            <param name="ssResults"></param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.IssMath_Parser.MssExpression_Calculate(System.String,OutSystems.NssMath_Parser.RLArgumentRecordList,System.Decimal@)">
+            <summary>
+            
+            </summary>
+            <param name="ssExpression"></param>
+            <param name="ssArguments"></param>
+            <param name="ssResults"></param>
+        </member>
+        <member name="T:OutSystems.NssMath_Parser.STArgumentStructure">
+            <summary>
+            Structure <code>STArgumentStructure</code> that represents the Service Studio structure
+             <code>Argument</code> <p> Description: </p>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.STArgumentStructure.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.STArgumentStructure.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.STArgumentStructure.ReadIM(OutSystems.NssMath_Parser.STArgumentStructure)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssMath_Parser.RCArgumentRecord">
+            <summary>
+            Structure <code>RCArgumentRecord</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RCArgumentRecord.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RCArgumentRecord.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RCArgumentRecord.ReadIM(OutSystems.NssMath_Parser.RCArgumentRecord)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssMath_Parser.RLArgumentRecordList">
+            <summary>
+            RecordList type <code>RLArgumentRecordList</code> that represents a record list of
+             <code>Argument</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RLArgumentRecordList.#ctor">
+            <summary>
+            Default Constructor
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RLArgumentRecordList.#ctor(System.Data.IDbTransaction)">
+            <summary>
+            Constructor with transaction parameter
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RLArgumentRecordList.#ctor(System.Data.IDbTransaction,OutSystems.HubEdition.RuntimePlatform.Db.OSList{OutSystems.NssMath_Parser.RCArgumentRecord}.ReadDBMethodDelegate)">
+            <summary>
+            Constructor with transaction parameter and alternate read method
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+            <param name="alternateReadDBMethod"> Alternate Read Method</param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RLArgumentRecordList.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Constructor declaration for serialization
+            </summary>
+            <param name="info"> SerializationInfo</param>
+            <param name="context"> StreamingContext</param>
+        </member>
+        <member name="M:OutSystems.NssMath_Parser.RLArgumentRecordList.NewList">
+            <summary>
+            Create as new list
+            </summary>
+            <returns>The new record list</returns>
+        </member>
+    </members>
+</doc>

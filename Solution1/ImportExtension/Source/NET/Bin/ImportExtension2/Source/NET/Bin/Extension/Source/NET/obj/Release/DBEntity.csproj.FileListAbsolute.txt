@@ -1,0 +1,5 @@
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\Bin\Extension\Source\NET\bin\OutSystems.NssDBEntity.dll
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\Bin\Extension\Source\NET\bin\OutSystems.NssDBEntity.xml
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\Bin\Extension\Source\NET\obj\Release\DBEntity.csproj.AssemblyReference.cache
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\Bin\Extension\Source\NET\obj\Release\DBEntity.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\ImportExtension\Source\NET\Bin\ImportExtension2\Source\NET\Bin\Extension\Source\NET\obj\Release\OutSystems.NssDBEntity.dll

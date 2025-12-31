@@ -1,0 +1,5 @@
+E:\C#\Solution1\ExtensionReverse\Source\NET\bin\OutSystems.NssExtensionReverse.dll
+E:\C#\Solution1\ExtensionReverse\Source\NET\bin\OutSystems.NssExtensionReverse.xml
+E:\C#\Solution1\ExtensionReverse\Source\NET\obj\Release\ExtensionReverse.csproj.AssemblyReference.cache
+E:\C#\Solution1\ExtensionReverse\Source\NET\obj\Release\ExtensionReverse.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\ExtensionReverse\Source\NET\obj\Release\OutSystems.NssExtensionReverse.dll

@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssCSVParser</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssCSVParser.CssCSVParser.MssParseCSV(System.String,OutSystems.NssCSVParser.RLPersonRecordList@)">
+            <summary>
+            
+            </summary>
+            <param name="ssCsvText_"></param>
+            <param name="ssParsedPersons_"></param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.IssCSVParser.MssParseCSV(System.String,OutSystems.NssCSVParser.RLPersonRecordList@)">
+            <summary>
+            
+            </summary>
+            <param name="ssCsvText_"></param>
+            <param name="ssParsedPersons_"></param>
+        </member>
+        <member name="T:OutSystems.NssCSVParser.STPersonStructure">
+            <summary>
+            Structure <code>STPersonStructure</code> that represents the Service Studio structure
+             <code>Person</code> <p> Description: </p>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.STPersonStructure.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.STPersonStructure.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.STPersonStructure.ReadIM(OutSystems.NssCSVParser.STPersonStructure)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssCSVParser.RCPersonRecord">
+            <summary>
+            Structure <code>RCPersonRecord</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RCPersonRecord.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RCPersonRecord.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RCPersonRecord.ReadIM(OutSystems.NssCSVParser.RCPersonRecord)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssCSVParser.RLPersonRecordList">
+            <summary>
+            RecordList type <code>RLPersonRecordList</code> that represents a record list of
+             <code>Person</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RLPersonRecordList.#ctor">
+            <summary>
+            Default Constructor
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RLPersonRecordList.#ctor(System.Data.IDbTransaction)">
+            <summary>
+            Constructor with transaction parameter
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RLPersonRecordList.#ctor(System.Data.IDbTransaction,OutSystems.HubEdition.RuntimePlatform.Db.OSList{OutSystems.NssCSVParser.RCPersonRecord}.ReadDBMethodDelegate)">
+            <summary>
+            Constructor with transaction parameter and alternate read method
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+            <param name="alternateReadDBMethod"> Alternate Read Method</param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RLPersonRecordList.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Constructor declaration for serialization
+            </summary>
+            <param name="info"> SerializationInfo</param>
+            <param name="context"> StreamingContext</param>
+        </member>
+        <member name="M:OutSystems.NssCSVParser.RLPersonRecordList.NewList">
+            <summary>
+            Create as new list
+            </summary>
+            <returns>The new record list</returns>
+        </member>
+    </members>
+</doc>

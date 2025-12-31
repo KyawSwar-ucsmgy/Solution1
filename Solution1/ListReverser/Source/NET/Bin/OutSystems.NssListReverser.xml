@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssListReverser</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssListReverser.CssListReverser.MssReverser(OutSystems.NssListReverser.RLOutputStructureRecordList,OutSystems.NssListReverser.RLOutputStructureRecordList@)">
+            <summary>
+            
+            </summary>
+            <param name="ssInputText"></param>
+            <param name="ssOutputResult"></param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.IssListReverser.MssReverser(OutSystems.NssListReverser.RLOutputStructureRecordList,OutSystems.NssListReverser.RLOutputStructureRecordList@)">
+            <summary>
+            
+            </summary>
+            <param name="ssInputText"></param>
+            <param name="ssOutputResult"></param>
+        </member>
+        <member name="T:OutSystems.NssListReverser.STOutputStructureStructure">
+            <summary>
+            Structure <code>STOutputStructureStructure</code> that represents the Service Studio structure
+             <code>OutputStructure</code> <p> Description: </p>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssListReverser.STOutputStructureStructure.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.STOutputStructureStructure.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.STOutputStructureStructure.ReadIM(OutSystems.NssListReverser.STOutputStructureStructure)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssListReverser.RCOutputStructureRecord">
+            <summary>
+            Structure <code>RCOutputStructureRecord</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RCOutputStructureRecord.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RCOutputStructureRecord.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RCOutputStructureRecord.ReadIM(OutSystems.NssListReverser.RCOutputStructureRecord)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssListReverser.RLOutputStructureRecordList">
+            <summary>
+            RecordList type <code>RLOutputStructureRecordList</code> that represents a record list of
+             <code>OutputStructure</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RLOutputStructureRecordList.#ctor">
+            <summary>
+            Default Constructor
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RLOutputStructureRecordList.#ctor(System.Data.IDbTransaction)">
+            <summary>
+            Constructor with transaction parameter
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RLOutputStructureRecordList.#ctor(System.Data.IDbTransaction,OutSystems.HubEdition.RuntimePlatform.Db.OSList{OutSystems.NssListReverser.RCOutputStructureRecord}.ReadDBMethodDelegate)">
+            <summary>
+            Constructor with transaction parameter and alternate read method
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+            <param name="alternateReadDBMethod"> Alternate Read Method</param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RLOutputStructureRecordList.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Constructor declaration for serialization
+            </summary>
+            <param name="info"> SerializationInfo</param>
+            <param name="context"> StreamingContext</param>
+        </member>
+        <member name="M:OutSystems.NssListReverser.RLOutputStructureRecordList.NewList">
+            <summary>
+            Create as new list
+            </summary>
+            <returns>The new record list</returns>
+        </member>
+    </members>
+</doc>

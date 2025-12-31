@@ -1,0 +1,5 @@
+E:\C#\Solution1\CSV\Source\NET\bin\OutSystems.NssCSV.dll
+E:\C#\Solution1\CSV\Source\NET\bin\OutSystems.NssCSV.xml
+E:\C#\Solution1\CSV\Source\NET\obj\Release\CSV.csproj.AssemblyReference.cache
+E:\C#\Solution1\CSV\Source\NET\obj\Release\CSV.csproj.CoreCompileInputs.cache
+E:\C#\Solution1\CSV\Source\NET\obj\Release\OutSystems.NssCSV.dll

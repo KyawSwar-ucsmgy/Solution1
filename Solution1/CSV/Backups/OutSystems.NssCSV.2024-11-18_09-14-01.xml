@@ -1,0 +1,114 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssCSV</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssCSV.CssCSV.MssCSVData1(System.Byte[],OutSystems.NssCSV.RLCSVDataRecordList@)">
+            <summary>
+            
+            </summary>
+            <param name="ssinputFile"></param>
+            <param name="ssCSVData"></param>
+        </member>
+        <member name="M:OutSystems.NssCSV.CssCSV.MssAction1(System.Byte[])">
+            <summary>
+            
+            </summary>
+            <param name="ssinputFile"></param>
+        </member>
+        <member name="M:OutSystems.NssCSV.IssCSV.MssCSVData1(System.Byte[],OutSystems.NssCSV.RLCSVDataRecordList@)">
+            <summary>
+            
+            </summary>
+            <param name="ssinputFile"></param>
+            <param name="ssCSVData"></param>
+        </member>
+        <member name="T:OutSystems.NssCSV.STCSVDataStructure">
+            <summary>
+            Structure <code>STCSVDataStructure</code> that represents the Service Studio structure
+             <code>CSVData</code> <p> Description: </p>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSV.STCSVDataStructure.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssCSV.STCSVDataStructure.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssCSV.STCSVDataStructure.ReadIM(OutSystems.NssCSV.STCSVDataStructure)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssCSV.RCCSVDataRecord">
+            <summary>
+            Structure <code>RCCSVDataRecord</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSV.RCCSVDataRecord.Read(System.Data.IDataReader,System.Int32@)">
+            <summary>
+            Read a record from database
+            </summary>
+            <param name="r"> Data base reader</param>
+            <param name="index"> index</param>
+        </member>
+        <member name="M:OutSystems.NssCSV.RCCSVDataRecord.ReadDB(System.Data.IDataReader)">
+            <summary>
+            Read from database
+            </summary>
+            <param name="r"> Data reader</param>
+        </member>
+        <member name="M:OutSystems.NssCSV.RCCSVDataRecord.ReadIM(OutSystems.NssCSV.RCCSVDataRecord)">
+            <summary>
+            Read from record
+            </summary>
+            <param name="r"> Record</param>
+        </member>
+        <member name="T:OutSystems.NssCSV.RLCSVDataRecordList">
+            <summary>
+            RecordList type <code>RLCSVDataRecordList</code> that represents a record list of
+             <code>CSVData</code>
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSV.RLCSVDataRecordList.#ctor">
+            <summary>
+            Default Constructor
+            </summary>
+        </member>
+        <member name="M:OutSystems.NssCSV.RLCSVDataRecordList.#ctor(System.Data.IDbTransaction)">
+            <summary>
+            Constructor with transaction parameter
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+        </member>
+        <member name="M:OutSystems.NssCSV.RLCSVDataRecordList.#ctor(System.Data.IDbTransaction,OutSystems.HubEdition.RuntimePlatform.Db.OSList{OutSystems.NssCSV.RCCSVDataRecord}.ReadDBMethodDelegate)">
+            <summary>
+            Constructor with transaction parameter and alternate read method
+            </summary>
+            <param name="trans"> IDbTransaction Parameter</param>
+            <param name="alternateReadDBMethod"> Alternate Read Method</param>
+        </member>
+        <member name="M:OutSystems.NssCSV.RLCSVDataRecordList.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Constructor declaration for serialization
+            </summary>
+            <param name="info"> SerializationInfo</param>
+            <param name="context"> StreamingContext</param>
+        </member>
+        <member name="M:OutSystems.NssCSV.RLCSVDataRecordList.NewList">
+            <summary>
+            Create as new list
+            </summary>
+            <returns>The new record list</returns>
+        </member>
+    </members>
+</doc>
